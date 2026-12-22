@@ -28,6 +28,6 @@ Investigate and monitor windows security logs for suspicious activity and create
 ## Step 5: Create a document listing security event findings
 
 ### Log Analysis
-![Log analysis](screenshots/security%20log%20analysis.docx)
+![Log analysis](screenshots/security%20log%20analysis.pdf)
 
   
