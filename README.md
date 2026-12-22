@@ -23,7 +23,7 @@ Investigate and monitor windows security logs for suspicious activity and create
 ## Step 4: Use powershell to export log findings to Excel spreadsheet
 
 ### Powershell
-![Export command]()
+Get-WinEvent -FilterHashtable @{LogName='Security'; ID=4625} | Select-Object TimeCreated, Message | Export-Csv "$env:USERPROFILE\Desktop\FailedLogins.csv" -NoTypeInformation
 
 ## Step 5: Create a document listing security event findings
 
